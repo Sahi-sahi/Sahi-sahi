@@ -1,16 +1,47 @@
-## Hi there 👋
+# Sahithya Thota
 
-<!--
-**Sahi-sahi/Sahi-sahi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Frontend Developer | 📍 Hyderabad, India
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a passionate Frontend Developer who loves building
+clean and responsive websites. Currently expanding my
+skills towards Full Stack Development.
+
+
+## Skills
+
+| Technology | Level |
+|------------|-------|
+| Python | ⭐⭐⭐ |
+| HTML5 | ⭐⭐⭐⭐ |
+| CSS3 | ⭐⭐⭐⭐ |
+| JavaScript | ⭐⭐⭐⭐ |
+| Bootstrap | ⭐⭐⭐ |
+| Angular | ⭐⭐⭐ |
+
+
+## Certifications
+
+| Certificate | Platform | Date |
+|-------------|----------|------|
+| JavaScript Intermediate | HackerRank | March 2026 |
+
+
+## Projects
+
+| Project | Tech Used | Link |
+|---------|-----------|------|
+| My Portfolio | HTML, CSS, JS | (https://sahi-sahi.github.io/My---Portfolio-) |
+
+---
+
+## Connect With Me
+
+| Platform | Link |
+|----------|------|
+| 💼 LinkedIn | https://www.linkedin.com/in/sahithyathota764/ |
+| 📧 Email | thotasahithya64@email.com |
+| 🐙 GitHub | [Sahi-sahi](https://github.com/Sahi-sahi) |
+
+
