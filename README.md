@@ -1,10 +1,10 @@
 # Sahithya Thota
 
-💻 Frontend Developer | 📍 Hyderabad, India
+💻 Full Stack Developer | 📍 Hyderabad, India
 
 ## About Me
 
-I am a passionate Frontend Developer who loves building
+I am a passionate Full stack Developer who loves building
 clean and responsive websites. Currently expanding my
 skills towards Full Stack Development.
 
